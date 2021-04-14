@@ -13,17 +13,6 @@ Our analytic solution of the proposed scheme recovers the dynamics perfectly and
 <p align="center">
 	<img src="https://i.imgur.com/7K9v5M0.png" | height=500>
 </p>
-TV flow decomposed into nonlinear modes (using time-rescaled-DMD):
-
-<p align="center">
-	<img src="https://i.imgur.com/UKDQt6Z.png" | height=140 >
-</p>
-
-Comparison of original TV flow vs. Time-Rescaled TV flow:
-<p align="center">
-	<img src="https://i.imgur.com/6Q5hDU4.gif">
-</p>
-
 
 
 
