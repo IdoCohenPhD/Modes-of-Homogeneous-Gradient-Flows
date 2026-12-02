@@ -1,6 +1,6 @@
 # Modes of Homogeneous Gradient Flow
 
-Code repository for our version of ["Modes of Homogeneous Gradient Flow"](https://www.researchgate.net/profile/Ido-Cohen-7/publication/347965239_Modes_of_Homogeneous_Gradient_Flows/links/5fea965145851553a00188a3/Modes-of-Homogeneous-Gradient-Flows.pdf) by [Ido Cohen](https://idoc.webgr.technion.ac.il/), Omri Azencot, Pavel Lifshits, [Guy Gilboa](https://guygilboa.net.technion.ac.il/), at Technion - Israel Institute of Technology.
+Code repository for our version of ["Modes of Homogeneous Gradient Flow"](https://epubs.siam.org/doi/epdf/10.1137/20M1388577) by [Ido Cohen](https://idoc.webgr.technion.ac.il/), Omri Azencot, Pavel Lifshits, [Guy Gilboa](https://guygilboa.net.technion.ac.il/), at Technion - Israel Institute of Technology.
 
 Finding latent structures in data is drawing increasing attention in diverse fields such as image and signal processing, fluid dynamics, and machine learning. 
 In this work we examine the problem of finding the main modes of gradient flows. Gradient descent is a fundamental process in optimization where its stochastic version is prominent in training of neural networks. 
